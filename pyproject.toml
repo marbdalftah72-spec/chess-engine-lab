@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chess-engine-lab"
+version = "0.1.0"
+description = "Standard-library-only chess engine and analysis platform in Python"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Ammar (AI Engineer)" }]
+dependencies = []
+
+[project.scripts]
+chess-engine-lab = "chess_engine_lab.cli:main"
+
+[tool.setuptools]
+packages = ["chess_engine_lab"]
